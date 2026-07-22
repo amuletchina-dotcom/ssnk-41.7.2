@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuSuNaKa V41.7</title>
+
+<style>
+body{
+    margin:0;
+    background:#111;
+}
+
+/* 右侧预览区（锁定） */
+.preview-panel{
+    position:absolute;
+    left:520px;
+    top:220px;
+    width:520px;
+    height:1040px;
+}
+
+/* 第一关预览图（锁定） */
+.preview-image{
+    position:absolute;
+    left:20px;
+    top:90px;
+    width:480px;
+    height:820px;
+
+    object-fit:cover;
+    object-position:center;
+
+    border-radius:24px;
+
+    user-select:none;
+    pointer-events:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="preview-panel">
+    <img
+        class="preview-image"
+        src="room_previews/Room01_preview.jpg"
+        alt="Room01 Preview">
+</div>
+
+</body>
+</html>

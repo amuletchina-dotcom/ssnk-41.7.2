@@ -1,0 +1,1 @@
+SSNK V41.7 第一关预览图锁定版\n\n右侧预览区：x=520 y=220 w=520 h=1040\n实际图片：x=540 y=310 w=480 h=820\n显示模式：object-fit: cover\n后续第2-6关只需替换 room_previews 下的图片。
